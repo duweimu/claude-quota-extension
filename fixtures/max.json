@@ -1,0 +1,31 @@
+{
+  "orgId": "org-max",
+  "usage": {
+    "five_hour": {
+      "utilization": 67,
+      "resets_at": "2026-04-03T17:30:00.000Z"
+    },
+    "seven_day": {
+      "utilization": 44,
+      "resets_at": "2026-04-10T04:00:00.000Z"
+    },
+    "seven_day_sonnet": {
+      "utilization": 82,
+      "resets_at": "2026-04-10T04:00:00.000Z"
+    },
+    "seven_day_opus": {
+      "utilization": 15,
+      "resets_at": "2026-04-10T04:00:00.000Z"
+    }
+  },
+  "bootstrap": {
+    "org_growthbook": {
+      "user": {
+        "isPro": false,
+        "isRaven": false,
+        "isMax": true,
+        "maxTier": "20x"
+      }
+    }
+  }
+}

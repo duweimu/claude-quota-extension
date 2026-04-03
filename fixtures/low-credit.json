@@ -1,0 +1,26 @@
+{
+  "orgId": "org-low-credit",
+  "usage": {
+    "five_hour": {
+      "utilization": 61,
+      "resets_at": "2026-04-03T19:00:00.000Z"
+    },
+    "extra_usage": {
+      "is_enabled": true,
+      "monthly_limit": 15000,
+      "used_credits": 2000
+    }
+  },
+  "credits": {
+    "amount": 3200
+  },
+  "bootstrap": {
+    "org_growthbook": {
+      "user": {
+        "isPro": true,
+        "isRaven": false,
+        "isMax": false
+      }
+    }
+  }
+}

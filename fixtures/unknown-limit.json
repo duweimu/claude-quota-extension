@@ -1,0 +1,22 @@
+{
+  "orgId": "org-unknown-limit",
+  "usage": {
+    "five_hour": {
+      "utilization": 33,
+      "resets_at": "2026-04-03T18:30:00.000Z"
+    },
+    "workspace_month": {
+      "utilization": 91,
+      "resets_at": "2026-04-30T00:00:00.000Z"
+    }
+  },
+  "bootstrap": {
+    "org_growthbook": {
+      "user": {
+        "isPro": true,
+        "isRaven": false,
+        "isMax": false
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "orgId": "org-pro",
+  "usage": {
+    "five_hour": {
+      "utilization": 48,
+      "resets_at": "2026-04-03T18:00:00.000Z"
+    },
+    "seven_day": {
+      "utilization": 57,
+      "resets_at": "2026-04-09T01:00:00.000Z"
+    }
+  },
+  "bootstrap": {
+    "org_growthbook": {
+      "user": {
+        "isPro": true,
+        "isRaven": false,
+        "isMax": false
+      }
+    }
+  }
+}

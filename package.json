@@ -1,0 +1,9 @@
+{
+  "name": "claude-quota-extension",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-only Chrome extension that shows Claude web quota information.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "orgId": "org-team-extra",
+  "usage": {
+    "five_hour": {
+      "utilization": 73,
+      "resets_at": "2026-04-03T15:40:00.000Z"
+    },
+    "seven_day": {
+      "utilization": 64,
+      "resets_at": "2026-04-09T22:00:00.000Z"
+    },
+    "extra_usage": {
+      "is_enabled": true,
+      "monthly_limit": 10000,
+      "used_credits": 2750
+    }
+  },
+  "credits": {
+    "amount": 4100
+  },
+  "bootstrap": {
+    "org_growthbook": {
+      "user": {
+        "isPro": false,
+        "isRaven": true,
+        "isMax": false
+      }
+    }
+  }
+}

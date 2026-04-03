@@ -1,0 +1,22 @@
+{
+  "orgId": "org-expired-reset",
+  "usage": {
+    "five_hour": {
+      "utilization": 96,
+      "resets_at": "2026-04-03T11:50:00.000Z"
+    },
+    "seven_day": {
+      "utilization": 28,
+      "resets_at": "2026-04-09T01:00:00.000Z"
+    }
+  },
+  "bootstrap": {
+    "org_growthbook": {
+      "user": {
+        "isPro": false,
+        "isRaven": false,
+        "isMax": false
+      }
+    }
+  }
+}
